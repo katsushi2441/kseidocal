@@ -27,8 +27,8 @@ const CACHE = __DIR__ . '/kseidocal_data/cache';
 
 // 当社のシステム（kappstore）とデモ
 const TOOLS = [
-    'kchingin'  => ['Kurage 最低賃金・賃上げ助成金チェック', SITE . '/kchingin.php/', '時給の一覧から、人件費の増加と業務改善助成金の目安を計算（無料）', true],
-    'ktoriteki' => ['Kurage 取適法チェック', SITE . '/ktoriteki.php/', '対象かどうかと、4つの義務・11の禁止行為を点検（無料）', true],
+    'kchingin'  => ['Kurage 最低賃金・賃上げ助成金チェック', SITE . '/kchingin.php/', '時給の一覧から、人件費の増加と業務改善助成金の目安を計算', true],
+    'ktoriteki' => ['Kurage 取適法チェック', SITE . '/ktoriteki.php/', '対象かどうかと、4つの義務・11の禁止行為を点検', true],
     'kkintai'   => ['Kurage 勤怠（顔打刻）', 'https://kappstore.exbridge.jp/app.php?id=f0f56c6e4da881be', '週の労働時間を正確に記録し、加入の対象になる人を見落とさない', false],
     'kweborder' => ['Kurage Web Order（受発注）', 'https://kappstore.exbridge.jp/app.php?id=88acc4be142bd444', '発注の内容をWEBで明示し、記録を残す', false],
     'kbilling'  => ['Kurage 請求書（kbilling）', 'https://kappstore.exbridge.jp/app.php?id=15abb025dc2ee4f6', '請求書の発行と入金の確認・支払期日の管理', false],
