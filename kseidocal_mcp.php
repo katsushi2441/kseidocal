@@ -57,7 +57,7 @@ function ks_item(array $a): array
     return ['slug' => $it['slug'], 'name' => $it['name'], 'category' => $it['cat'], 'date' => $it['date'], 'when' => $it['when']] + ks_status($it['date'])
         + ['dates_by_employees' => $it['size'] ?? null, 'what' => $it['what'], 'todo' => $it['todo'], 'source' => ['title' => $it['src'][0], 'url' => $it['src'][1]],
            'kokkai' => ['keyword' => $it['kokkai'], 'total_speeches' => $k['total'] ?? null, 'latest' => $k['rows'] ?? [], 'source' => '国立国会図書館 国会会議録検索システム（1日キャッシュ）'],
-           'page' => BASE . '/' . $it['slug'] . '/'];
+           'page' => BASE . '/i/' . $it['slug'] . '/'];
 }
 
 $B = fn($d) => ['type' => 'boolean', 'description' => $d];
