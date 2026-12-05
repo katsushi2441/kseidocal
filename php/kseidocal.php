@@ -191,6 +191,9 @@ function tool_cards(array $keys, string $ref): string {
     return $s . '</div>';
 }
 
+// kseidocal_mcp.php（AI の窓口）が項目と国会の議論の取り方だけを読むときは、ここで止める
+if (defined('KSEIDOCAL_AS_LIBRARY')) { return; }
+
 // ---------------- ルーティング ----------------
 $path = $_SERVER['PATH_INFO'] ?? '';
 if ($path === '' && !str_ends_with((string)($_SERVER['REQUEST_URI'] ?? ''), '/') && !str_contains((string)($_SERVER['REQUEST_URI'] ?? ''), '?')) { header('Location: ' . BASE . '/', true, 302); exit; }

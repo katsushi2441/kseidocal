@@ -4,6 +4,19 @@
 
 公開: https://kurage.exbridge.jp/kseidocal.php/
 
+## AI に読ませる窓口（MCP）
+
+Claude Code・Claude Desktop・Codex などの AI から、画面と同じ制度の変更の一覧を読めます。`kseidocal_mcp.php`（リポジトリ直下・PHP 1ファイル・依存なし）が `php/kseidocal.php` の `ITEMS` と国会の議論の取り方をそのまま読むので、項目は1か所にしかありません。入力はどこにも保存しません（外に出るのは、項目に決めてあるキーワードでの国会会議録検索 API への問い合わせだけ）。
+
+- `seido_calendar` … 会社の条件（従業員数・パート・外注・お客さま対応・インボイスの2割特例）から、関係する制度の変更を施行日の順に
+- `seido_item` … 1項目のくわしい中身（何が変わるか・やること・出典）と国会での直近の議論
+
+```
+claude mcp add kseidocal -- php /path/to/kseidocal/kseidocal_mcp.php
+```
+
+使い方の例：「従業員25人・パートあり・外注なしの会社で、これから関係する制度の変更と、来年の春までにやることをまとめて」
+
 置き方: `php/kseidocal.php` を PHP 8.1 以上（curl 拡張）のサーバーに置くだけ。`kseidocal_data/cache` に書き込めること。項目は `ITEMS` 定数で、日付は必ず省庁の公式ページで確かめてから足す。
 
 税務・労務・法律の助言ではありません。ライセンス: MIT（株式会社エクスブリッジ）
